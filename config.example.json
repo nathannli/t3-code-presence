@@ -1,0 +1,21 @@
+{
+  "clientId": "",
+  "dbPath": "~/.t3/userdata/statev2.sqlite",
+  "pollIntervalSeconds": 5,
+  "hideAfterIdleMinutes": 15,
+  "showBranch": false,
+  "showThreadTitle": false,
+  "projects": {
+    "example-private-repo": "hidden",
+    "t3-code-presence": "T3 Code Presence"
+  },
+  "images": {
+    "working": "t3_logo",
+    "idle": "t3_logo",
+    "providers": {
+      "claudeAgent": "claude",
+      "codex": "codex",
+      "antigravity": "gemini"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "t3-code-presence",
+  "version": "0.1.0",
+  "description": "Zero-dependency Discord Rich Presence daemon for T3 Code",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "bin": {
+    "t3-code-presence": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js run",
+    "test": "node --test test/*.test.js"
+  }
+}

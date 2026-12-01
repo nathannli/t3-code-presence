@@ -1,0 +1,13 @@
+[Unit]
+Description=T3 Code Discord Rich Presence
+After=graphical-session.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/t3-code-presence
+ExecStart=/usr/bin/env node %h/t3-code-presence/src/cli.js run
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
